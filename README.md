@@ -17,6 +17,13 @@ It handles **imbalanced data**, applies **SMOTE oversampling**, and compares mod
 
 The dataset is highly **imbalanced**, with only ~0.17% fraudulent cases.
 
+##
+The dataset used in this project is available on Kaggle:
+[Credit Card Fraud Detection Dataset](https://www.kaggle.com/mlg-ulb/creditcardfraud)
+
+After downloading, place the `creditcard.csv` file in the `data/` folder:
+
+
 ---
 
 ### ⚙️ Project Workflow
